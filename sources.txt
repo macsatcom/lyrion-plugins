@@ -1,0 +1,10 @@
+# One repo.xml URL per plugin. Lines starting with # are ignored.
+https://raw.githubusercontent.com/macsatcom/Lyrion_DAB_Radio/main/repo.xml
+https://raw.githubusercontent.com/macsatcom/Lyrion_FM_Radio/main/repo.xml
+https://raw.githubusercontent.com/macsatcom/Lyrion_TEF_FM_Radio/main/repo.xml
+https://raw.githubusercontent.com/macsatcom/LyrionSpottyIce/master/repo.xml
+https://raw.githubusercontent.com/macsatcom/lyrion-dansk-radio/main/repo.xml
+https://raw.githubusercontent.com/macsatcom/lms-plugin-dr-podcasts/main/repo.xml
+https://raw.githubusercontent.com/macsatcom/SBRadio/main/repo.xml
+https://github.com/macsatcom/Lyrion_Yousee_Musik/releases/latest/download/repo.xml
+https://github.com/macsatcom/Lyrion_MQTT/releases/latest/download/repo.xml

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extensions>
+  <details>
+    <title lang="EN">Kasper S Nielsen's Lyrion plugins</title>
+  </details>
+  <plugins>
+    <plugin name="DABRadio" version="1.03" minTarget="7.6" maxTarget="*">
+      <title lang="EN">DAB Radio</title>
+      <desc lang="EN">DAB+ radio reception via RTL-SDR and welle-cli</desc>
+      <url>https://github.com/macsatcom/Lyrion_DAB_Radio/releases/download/plugin-v1.03/DABRadio-1.03.zip</url>
+      <link>https://github.com/macsatcom/Lyrion_DAB_Radio</link>
+      <sha>f23848f080951106582900c807c8de7cc6f0bf88</sha>
+      <creator>Kasper S Nielsen</creator>
+      <creatorEmail>kasper@smsweb.dk</creatorEmail>
+    </plugin>
+    <plugin name="DKRadio" version="0.1.2" minTarget="8.0" maxTarget="*" category="radio">
+      <title lang="EN">DK Radio</title>
+      <title lang="DA">DK Radio</title>
+      <desc lang="EN">All Danish radio stations from radio.dk</desc>
+      <desc lang="DA">Alle danske radiostationer fra radio.dk</desc>
+      <link>https://github.com/macsatcom/lyrion-dansk-radio</link>
+      <creator>Kasper S Nielsen</creator>
+      <creatorEmail>kasper@smsweb.dk</creatorEmail>
+      <url>https://github.com/macsatcom/lyrion-dansk-radio/releases/download/plugin-v0.1.2/DKRadio-0.1.2.zip</url>
+      <sha>37dd925836f95eb7dac0598d39620d758037162f</sha>
+    </plugin>
+    <plugin name="DRPodcasts" version="0.1.7" minTarget="8.0" maxTarget="*">
+      <title lang="EN">DR Podcasts</title>
+      <title lang="DA">DR Podcasts</title>
+      <desc lang="EN">Browse and play podcasts from DR (Danmarks Radio)</desc>
+      <desc lang="DA">Gennemse og afspil podcasts fra DR (Danmarks Radio)</desc>
+      <creator>macsatcom</creator>
+      <email />
+      <url>https://github.com/macsatcom/lms-plugin-dr-podcasts/releases/download/v0.1.7/DRPodcasts-0.1.7.zip</url>
+      <sha>0000000000000000000000000000000000000000</sha>
+      <link>https://github.com/macsatcom/lms-plugin-dr-podcasts</link>
+      <category>musicservices</category>
+    </plugin>
+    <plugin name="FMRadio" version="1.06" minTarget="7.6" maxTarget="*">
+      <title lang="EN">FM Radio</title>
+      <desc lang="EN">FM Radio reception via RTL-SDR with stereo audio and live RDS metadata (station name and RadioText)</desc>
+      <url>https://github.com/macsatcom/Lyrion_FM_Radio/releases/download/plugin-v1.06/FMRadio-1.06.zip</url>
+      <link>https://github.com/macsatcom/Lyrion_FM_Radio</link>
+      <sha>9fcb1f2d01a943b8395a93a82f271db306e229fc</sha>
+      <creator>Kasper S Nielsen</creator>
+      <creatorEmail>kasper@smsweb.dk</creatorEmail>
+    </plugin>
+    <plugin name="LyrionMQTT" version="0.1.2" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Lyrion MQTT</title>
+      <desc lang="EN">Publishes player state and now-playing info to MQTT, with Home Assistant discovery.</desc>
+      <url>https://github.com/macsatcom/Lyrion_MQTT/releases/download/v0.1.2/LyrionMQTT-0.1.2.zip</url>
+      <sha>fbb42a58ecead502f2cb291430720de098187ba1</sha>
+      <creator>macsatcom</creator>
+      <category>tools</category>
+      <link>https://github.com/macsatcom/Lyrion_MQTT</link>
+    </plugin>
+    <plugin name="Music247e" version="0.1.0" minTarget="8.0" maxTarget="*">
+      <title lang="EN">YouSee/Telmore Musik</title>
+      <title lang="DA">YouSee/Telmore Musik</title>
+      <desc lang="EN">Browse, search and stream YouSee Musik and Telmore Musik on Lyrion Music Server. Unofficial.</desc>
+      <desc lang="DA">Gennemse, søg og afspil YouSee Musik og Telmore Musik på Lyrion Music Server. Uofficielt.</desc>
+      <url>https://github.com/macsatcom/Lyrion_Yousee_Musik/releases/download/plugin-v0.1.0/Music247e-0.1.0.zip</url>
+      <link>https://github.com/macsatcom/Lyrion_Yousee_Musik</link>
+      <sha>8f69c143f5d2b75bca23a2789cd51d2a52e74cd8</sha>
+      <creator>Kasper S Nielsen</creator>
+      <creatorEmail>kasper@smsweb.dk</creatorEmail>
+    </plugin>
+    <plugin name="SBRadio" version="1.0.1" minTarget="7.9" maxTarget="*">
+      <title lang="EN">SB Radio Applets</title>
+      <desc lang="EN">Offers Standalone Base, Standalone Radio, Spotify Connect and AirPlay to Squeezebox Radio and Touch in the Applet Installer. The players download the applets from this LMS over plain HTTP.</desc>
+      <creator>macsatcom</creator>
+      <category>tools</category>
+      <link>https://github.com/macsatcom/SBRadio</link>
+      <url>https://github.com/macsatcom/SBRadio/releases/download/SBRadioPlugin-v1.0.1/SBRadio-1.0.1.zip</url>
+      <sha>b159843f4de6fd89ca3f65a7c544c315d9bf9aa9</sha>
+    </plugin>
+    <plugin name="SpottyIce" version="0.9.4" minTarget="8.0" maxTarget="*">
+      <title lang="EN">Spotty Ice</title>
+      <title lang="DA">Spotty Ice</title>
+      <desc lang="EN">Browse and play Spotify via a Spotify_Soloist_Icecast container.</desc>
+      <desc lang="DA">Gennemse og afspil Spotify via en Spotify_Soloist_Icecast-container.</desc>
+      <creator>Kasper S Nielsen</creator>
+      <category>musicservices</category>
+      <link>https://github.com/macsatcom/LyrionSpottyIce</link>
+      <icon>https://raw.githubusercontent.com/macsatcom/LyrionSpottyIce/master/SpottyIce/HTML/EN/plugins/SpottyIce/html/images/spottyice_svg.png</icon>
+      <url>https://github.com/macsatcom/LyrionSpottyIce/releases/download/v0.9.4/SpottyIce-0.9.4.zip</url>
+      <sha>8c5a0931ca511e1927a78a6613073f4e3c25ac4e</sha>
+    </plugin>
+    <plugin name="TEFRadio" version="0.91.2" minTarget="8.0" maxTarget="*">
+      <title lang="EN">TEF FM/AM Radio</title>
+      <desc lang="EN">FM and AM radio via TEF668X USB tuner — RDS metadata, FM scan, direct pipe into LMS</desc>
+      <url>https://github.com/macsatcom/Lyrion_TEF_FM_Radio/releases/download/plugin-v0.91.2/TEFRadio-0.91.2.zip</url>
+      <link>https://github.com/macsatcom/Lyrion_TEF_FM_Radio</link>
+      <icon>https://raw.githubusercontent.com/macsatcom/Lyrion_TEF_FM_Radio/main/Plugins/TEFRadio/HTML/EN/plugins/TEFRadio/html/images/icon.png</icon>
+      <sha>5fe971a42bb9f4f34c189fe9f7640b6ff3caa0c7</sha>
+      <creator>Kasper S Nielsen</creator>
+      <creatorEmail>kasper@smsweb.dk</creatorEmail>
+    </plugin>
+  </plugins>
+</extensions>
