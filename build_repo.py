@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a combined LMS repo.xml from the repo.xml files listed in sources.txt."""
 import copy
+import hashlib
 import re
 import sys
 import urllib.request
@@ -76,6 +77,29 @@ def render(plugins):
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="unicode") + "\n"
 
 
+def sha_mismatches(plugins, download):
+    """Names of plugins whose <sha> doesn't match the SHA-1 of the zip at <url>."""
+    bad = []
+    for plugin in plugins:
+        try:
+            actual = hashlib.sha1(download(plugin.findtext("url"))).hexdigest()
+        except Exception as error:
+            print(f"::warning::{plugin.get('name')}: could not download zip: {error}", file=sys.stderr)
+            bad.append(plugin.get("name"))
+            continue
+        if actual != (plugin.findtext("sha") or "").strip().lower():
+            print(f"::error::{plugin.get('name')}: sha in repo.xml is {plugin.findtext('sha')}, zip is {actual}",
+                  file=sys.stderr)
+            bad.append(plugin.get("name"))
+    return bad
+
+
+def download(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "lyrion-plugins-builder"})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        return response.read()
+
+
 def fetch(url):
     request = urllib.request.Request(url, headers={"User-Agent": "lyrion-plugins-builder"})
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -97,6 +121,10 @@ def main():
     plugins, warnings = merge(results, previous)
     for warning in warnings:
         print(f"::warning::{warning}", file=sys.stderr)
+
+    bad = sha_mismatches(plugins, download)
+    if bad:
+        sys.exit(f"Not writing repo.xml: sha check failed for {', '.join(bad)}")
 
     output = render(plugins)
     if not OUTPUT.exists() or OUTPUT.read_text(encoding="utf-8") != output:

@@ -61,6 +61,17 @@ class Merge(unittest.TestCase):
         self.assertEqual([p.get("version") for p in plugins], ["1.10"])
 
 
+class ShaCheck(unittest.TestCase):
+    def test_flags_placeholder_sha(self):
+        import hashlib
+        good = hashlib.sha1(b"zip").hexdigest()
+        xml = ('<extensions><plugins>'
+               f'<plugin name="Good" version="1"><url>u</url><sha>{good}</sha></plugin>'
+               '<plugin name="Bad" version="1"><url>u</url><sha>0000000000000000000000000000000000000000</sha></plugin>'
+               '</plugins></extensions>')
+        self.assertEqual(b.sha_mismatches(b.extract_plugins(xml), lambda url: b"zip"), ["Bad"])
+
+
 class Render(unittest.TestCase):
     def test_stable_output(self):
         p = b.extract_plugins(repo(("A", "1", "r")))
